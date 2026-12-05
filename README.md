@@ -12,12 +12,8 @@ Meet Ary, a robotic parrot that helps travelers discover Dominican culture.
 
 ## How Ary works
 
-```mermaid
-flowchart LR
-    A("Microphone · A traveler asks Ary a question.") --> B("Raspberry Pi · Runs the conversation and prepares Ary’s reply.") --> C("Speaker & display · The traveler hears Ary’s answer and sees her recommendations.")
-    D("Movement sketch · Sets the angles and timing for a movement.") --> E("Arduino Uno · Sends position signals to the servos.") --> F("Servomotors · Move Ary’s wings, beak or eyes.")
-    style B fill:#effab4,color:#161616,stroke:#9abb22
-    style E fill:#ffe0f1,color:#161616,stroke:#dd69a8
-```
+**Voice.** Ask Ary a question through the microphone. The Raspberry Pi prepares her reply. You hear her answer through the speaker and see her recommendations on screen.
+
+**Movement.** The Arduino Uno controls the servos that move Ary’s wings, beak, and eyes. Each sketch sets the angles and timing for one movement.
 
 [Try ary online!](https://arytheparrot.app)
