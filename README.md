@@ -1,17 +1,13 @@
-![Ary the Parrot, the Dominican cultural guide built by Mecánicos Express](ary-banner.png)
+![Ary the Parrot. No plans? I’ll guide ya! Mecánicos Express, DR.](ary-banner.png)
 
-Ary is a robotic parrot that helps visitors discover Dominican culture. A traveler can ask Ary what to do, then explore the places she recommends. This repository contains the Arduino sketches for her wings, beak, and eyes.
+Meet Ary, a robotic parrot that helps travelers discover Dominican culture.
 
-## Explore the code
+## Explore Ary’s movements
 
-| Sketch | What it controls |
-| --- | --- |
-| [CodeWings.ino](CodeWings.ino) | The servomotors that move Ary’s wings. |
-| [CodeBeak.ino](CodeBeak.ino) | The servomotor that opens and closes her beak. |
-| [CodeEyes.ino](CodeEyes.ino) | The sketch for eye movement. |
-
-The Raspberry Pi handles the conversation. The Arduino Uno controls the servomotors that bring Ary to life.
+<p>
+<a href="CodeWings.ino"><img src="ary-wings.png" width="31%" alt="Wings Arduino sketch"></a>
+<a href="CodeBeak.ino"><img src="ary-beak.png" width="31%" alt="Beak Arduino sketch"></a>
+<a href="CodeEyes.ino"><img src="ary-eyes.png" width="31%" alt="Eyes Arduino sketch"></a>
+</p>
 
 [Try Ary’s travel guide](https://arytheparrot.app)
-
-**Mecánicos Express · CUDENI · Dominican Republic**
